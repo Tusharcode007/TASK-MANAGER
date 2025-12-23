@@ -1,0 +1,133 @@
+:root {
+  /* Premium Monochrome Palette */
+  --bg-primary: #ffffff;
+  --bg-secondary: #fafafa;
+  --bg-hover: #f0f0f0;
+
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+
+  --border-subtle: #eaeaea;
+  --border-focus: #333333;
+
+  /* Accents - Monochrome only */
+  --accent-black: #000000;
+  --accent-gray: #f4f4f5;
+  --accent-dark-gray: #333333;
+
+  /* Semantic Accents (Subtle) */
+  --accent-blue: #e0f2fe;
+  --accent-blue-text: #0284c7;
+  --accent-amber: #fef3c7;
+  --accent-amber-text: #d97706;
+  --accent-emerald: #d1fae5;
+  --accent-emerald-text: #059669;
+
+  --bg-page: #fafafa;
+  --bg-surface: #ffffff;
+
+  /* Typography */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+
+  /* Shadows */
+  --shadow-card: 0px 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-hover: 0px 8px 16px rgba(0, 0, 0, 0.08);
+
+  /* Animation */
+  --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.dark {
+  --bg-primary: #121212;
+  --bg-secondary: #1E1E1E;
+  --bg-hover: #2C2C2C;
+
+  --text-primary: #EDEDED;
+  --text-secondary: #A0A0A0;
+  --text-tertiary: #666666;
+
+  --border-subtle: #333333;
+  --border-focus: #777777;
+
+  /* Accents - Inverted */
+  --accent-black: #FFFFFF;
+  --accent-gray: #2C2C2C;
+  --accent-dark-gray: #EDEDED;
+
+  --shadow-card: 0px 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-hover: 0px 8px 16px rgba(0, 0, 0, 0.6);
+
+  --accent-blue: #1e3a8a;
+  --accent-blue-text: #bfdbfe;
+  --accent-amber: #713f12;
+  --accent-amber-text: #fde68a;
+  --accent-emerald: #064e3b;
+  --accent-emerald-text: #6ee7b7;
+
+  --bg-page: #121212;
+  --bg-surface: #1E1E1E;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input {
+  font-family: inherit;
+  border: 1px solid var(--border-subtle);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+input:focus {
+  border-color: var(--border-focus);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
